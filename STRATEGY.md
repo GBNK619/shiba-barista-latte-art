@@ -30,3 +30,5 @@ shelf jars, and coffee beans on the wooden counter. No assets, no
 randomness, no network, no text anywhere in the image. The PNG is encoded
 from scratch (CRC32 + zlib deflate, 8-bit RGB) at exactly 1024x1024, well
 under the 1 MiB cap, so every run produces the identical file.
+
+Validated locally before submission.
